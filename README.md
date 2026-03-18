@@ -1,7 +1,10 @@
 
 # TaskFlow — Gerenciador de Tarefas
 
-Gerenciador de tarefas moderno e projeto de estudo feito com **HTML, CSS e JavaScript puro (Vanilla JS)** — sem frameworks, sem dependências.
+<img width="1855" height="913" alt="Captura de tela 2026-03-18 123324" src="https://github.com/user-attachments/assets/87c10f18-a1e6-4338-b02d-5349b848048a" />
+
+---
+Gerenciador de tarefas moderno e projeto de estudo feito com **HTML, CSS e JavaScript (Vanilla JS)** — sem frameworks, sem dependências.
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -47,5 +50,5 @@ todo-app/
 | `localStorage` | `saveTasks()` e `loadTasks()` |
 | Array methods | `filter`, `map`, `find`, `unshift` |
 | Template strings | `renderTaskItem()` |
-| Funções puras | `createTask()`, `escapeHTML()` |
+| Funções | `createTask()`, `escapeHTML()` |
 | Prevenção de XSS | `escapeHTML()` sanitiza o input do usuário |
