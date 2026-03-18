@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — Gerenciador de Tarefas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar__brand">
+          <span class="brand-name">TaskFlow</span>
+        </div>
+
+        <nav class="sidebar__filters">
+          <p class="sidebar__label">Filtros</p>
+          <button class="filter-btn active" data-filter="all">
+            <span class="filter-btn__icon"></span> Todas
+            <span class="filter-btn__count" id="count-all">0</span>
+          </button>
+          <button class="filter-btn" data-filter="pending">
+            <span class="filter-btn__icon"></span> Pendentes
+            <span class="filter-btn__count" id="count-pending">0</span>
+          </button>
+          <button class="filter-btn" data-filter="done">
+            <span class="filter-btn__icon"></span> Concluídas
+            <span class="filter-btn__count" id="count-done">0</span>
+          </button>
+        </nav>
+
+        <div class="sidebar__priorities">
+          <p class="sidebar__label">Prioridade</p>
+          <button class="filter-btn" data-filter="high">
+            <span class="priority-dot high"></span> Alta
+          </button>
+          <button class="filter-btn" data-filter="medium">
+            <span class="priority-dot medium"></span> Média
+          </button>
+          <button class="filter-btn" data-filter="low">
+            <span class="priority-dot low"></span> Baixa
+          </button>
+        </div>
+
+        <button class="clear-btn" id="clearDone">Limpar concluídas</button>
+      </aside>
+
+      <!-- Conteúdo principal -->
+      <main class="main">
+        <header class="main__header">
+          <div class="header__text">
+            <h1 class="header__title">Minhas Tarefas</h1>
+            <p class="header__subtitle" id="dateDisplay"></p>
+          </div>
+          <div class="progress-ring-wrapper">
+            <svg class="progress-ring" width="56" height="56">
+              <circle class="progress-ring__bg" cx="28" cy="28" r="22" />
+              <circle class="progress-ring__fill" cx="28" cy="28" r="22" id="progressCircle" />
+            </svg>
+            <span class="progress-ring__label" id="progressLabel">0%</span>
+          </div>
+        </header>
+
+        <!-- Input -->
+        <div class="input-area">
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="taskInput"
+              class="task-input"
+              placeholder="Adicionar nova tarefa..."
+              maxlength="120"
+            />
+            <div class="input-options">
+              <select id="prioritySelect" class="priority-select">
+                <option value="medium">Média</option>
+                <option value="high">Alta</option>
+                <option value="low">Baixa</option>
+              </select>
+              <button class="add-btn" id="addBtn">+ Adicionar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lista de tarefas -->
+        <div class="tasks-container">
+          <ul class="task-list" id="taskList"></ul>
+          <div class="empty-state" id="emptyState">
+            <span class="empty-state__icon">✦</span>
+            <p>Nenhuma tarefa por aqui.</p>
+            <small>Adicione algo acima para começar!</small>
+          </div>
+        </div>
+      </main>
+
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
